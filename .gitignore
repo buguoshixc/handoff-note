@@ -1,0 +1,14 @@
+# OS and editor temp files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+
+# Ephemeral handoff state
+.agents/handoff.md
+.agents/handoff-archive/

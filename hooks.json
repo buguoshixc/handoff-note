@@ -1,0 +1,11 @@
+{
+  "handoff-session-check": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "node ./scripts/handoff-helper.mjs session-start --client antigravity",
+        "timeout": 10
+      }
+    ]
+  }
+}

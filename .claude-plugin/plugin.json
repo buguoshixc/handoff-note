@@ -1,0 +1,33 @@
+{
+  "name": "handoff-note",
+  "version": "0.1.0",
+  "description": "Save session decisions, rejected paths, git-verified changes, and next steps to .agents/handoff.md so fresh sessions resume without repeating mistakes.",
+  "author": {
+    "name": "buguoshixc"
+  },
+  "homepage": "https://github.com/buguoshixc/handoff-note#readme",
+  "repository": "https://github.com/buguoshixc/handoff-note",
+  "license": "MIT",
+  "keywords": [
+    "handoff",
+    "context",
+    "session",
+    "resume",
+    "workflow",
+    "productivity"
+  ],
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/handoff-helper.mjs\" session-start --client claude",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

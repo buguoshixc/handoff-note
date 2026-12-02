@@ -1,0 +1,27 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "handoff-note",
+  "displayName": "Handoff Note",
+  "version": "0.1.0",
+  "description": "Save session decisions, rejected paths, git-verified changes, and next steps to .agents/handoff.md so fresh sessions resume without repeating mistakes.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Run /handoff to save our decisions, dead ends, and next step before starting a fresh session",
+    "Run /resume-handoff to check git drift and continue from the latest handoff note",
+    "Archive the completed handoff note after verifying the workspace state"
+  ],
+  "author": {
+    "name": "buguoshixc"
+  },
+  "homepage": "https://github.com/buguoshixc/handoff-note#readme",
+  "repository": "https://github.com/buguoshixc/handoff-note",
+  "license": "MIT",
+  "keywords": [
+    "handoff",
+    "context",
+    "session",
+    "resume",
+    "workflow",
+    "productivity"
+  ]
+}
